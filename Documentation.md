@@ -16,8 +16,9 @@ Choisissez le dossier cloné précédemment.
 
 ### Comment lancer le projet ?
 
-Cliquez simplement sur la flèche de lancement du projet, comme n'importe quel autre projet Unity.
+Si vous avez déjà une clé API OpenWeather, créez le fichier /Assets/StreamingAssets/config.json et glissez-la dedans. Sinon, demandez-nous le fichier.
 
+Cliquez simplement sur la flèche de lancement du projet, comme n'importe quel autre projet Unity.
 
 ### Liste des features
 - Déplacement continu
@@ -45,3 +46,7 @@ Le bouton de droite permet d'alterner entre trois environnements disponibles : u
 La simulation météo se base sur l'asset WeatherMaker et son système de profils. En effet, l'idée est de récupérer les données d'OpenWeather, notamment l'ID de la météo actuelle (voir [leur doc](https://openweathermap.org/weather-conditions#Weather-Condition-Codes-2)), et en fonction de celui-ci de dire à WeatherMaker d'appliquer le bon profil météo (pluie, vent, soleil...).
 On récupère également l'heure actuelle, avec la skybox également gérée par WeatherMaker, et la direction/vitesse du vent.
 Les données sur le vent sont ensuite transmises à un shader pour faire bouger les arbres en fonction du vent, avec plus ou moins d'intensité et dans la direction de celui-ci.
+
+### L'UI sur la fenêtre affiche "New Text" partout, que faire ?
+
+Vérifiez que vous avez bien glissé la bonne clé API au bon endroit (voir [comment lancer le projet](https://github.com/Esteban795/vreather/wiki/Documentation/#comment-lancer-le-projet-)).
