@@ -42,6 +42,6 @@ Le bouton de droite permet d'alterner entre trois environnements disponibles : u
 
 ### Comment est gérée la simulation météo ?
 
-La simulation météo se base sur l'asset WeatherMaker et son système de profils. En effet, l'idée est de récupérer les données d'OpenWeather, notamment l'ID de la météo actuelle, et en fonction de celui-ci de dire à WeatherMaker d'appliquer le bon profil météo (pluie, vent, soleil...).
+La simulation météo se base sur l'asset WeatherMaker et son système de profils. En effet, l'idée est de récupérer les données d'OpenWeather, notamment l'ID de la météo actuelle (voir [leur doc](https://openweathermap.org/weather-conditions#Weather-Condition-Codes-2)), et en fonction de celui-ci de dire à WeatherMaker d'appliquer le bon profil météo (pluie, vent, soleil...).
 On récupère également l'heure actuelle, avec la skybox également gérée par WeatherMaker, et la direction/vitesse du vent.
 Les données sur le vent sont ensuite transmises à un shader pour faire bouger les arbres en fonction du vent, avec plus ou moins d'intensité et dans la direction de celui-ci.
